@@ -28,12 +28,6 @@ Turns book content into TikTok-ready videos: script generation → async TTS →
 - CAS-based job claiming (no worker races) · append-only metrics · OFAT experiments
 - Stack: TypeScript monorepo · PostgreSQL (51 tables) · Remotion · ffmpeg
 
-### Morning Brief AI — Daily Automated Reporting
-Python pipeline reading Gmail labels + RSS, summarizing via Claude API, delivering a structured morning report email on schedule — saves ~1 hour every day, runs unattended.
-
-### GitHub Radar H — Automated AI Scoring System
-Scores repositories daily on 5 criteria with Fact-vs-AI citation labeling. Two-tier hybrid architecture (Gemini Flash filter → Claude Haiku analysis) keeps operating cost at **~$2.3/month**. Runs autonomously at 5:30 AM via GitHub Actions.
-
 ---
 
 ## 🛠 How I work
